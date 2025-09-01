@@ -1,0 +1,7 @@
+python_version = "3.12"
+
+[web]
+build = "streamlit run app.py --server.port $PORT --server.address 0.0.0.0"
+
+[env]
+GEMINI_API_KEY = ""
